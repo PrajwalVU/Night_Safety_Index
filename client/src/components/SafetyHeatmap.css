@@ -1,0 +1,46 @@
+.heatmap-container {
+  width: 100%;
+  position: relative;
+}
+
+.blinking-marker {
+  animation: blink 2s infinite;
+}
+
+@keyframes blink {
+  0%, 100% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.heatmap-legend {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.legend-color {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1px solid #333;
+}
+
+@media (max-width: 768px) {
+  .heatmap-legend {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
