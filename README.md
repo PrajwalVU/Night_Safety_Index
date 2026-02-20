@@ -30,7 +30,7 @@ A comprehensive web application designed to help women and night commuters stay 
 
 1. Clone the repository
 ```bash
-cd "e:\OneDrive\Desktop\final draft"
+https://github.com/PrajwalVU/UB-1058.git
 ```
 
 2. Install dependencies
